@@ -2,137 +2,89 @@
 
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Allure](https://img.shields.io/badge/Allure_Report-FF6C37?style=for-the-badge&logo=data:image/png;base64,&logoColor=white)
 
-> Portfolio test automation QA Engineer menggunakan **Playwright** dan **Selenium**, mencakup UI testing, API testing, dan CI/CD integration.
+> Kumpulan project automation QA: UI testing, API testing, performance testing, dan CI/CD, menggunakan Playwright, Selenium, Cypress, Karate, REST Assured, dan k6.
 
 ---
 
-## 📁 Struktur Project
+## 📚 Daftar Project
+
+| # | Project | Jenis Test | Tools / Stack |
+|---|---|---|---|
+| 01 | [saucelabs-playwright](projects/01-saucelabs-playwright) | UI E2E: login, cart, checkout, data-driven, load | Playwright, JavaScript, POM, Cucumber (BDD) |
+| 02 | [api-playwright](projects/02-api-playwright) | API: CRUD user & posts, validasi schema | Playwright API, JavaScript |
+| 03 | [selenium-java](projects/03-selenium-java) | UI | Selenium, Java, TestNG, Maven |
+| 04 | [selenium-java-ciao](projects/04-selenium-java-ciao) | UI | Selenium, Java, TestNG, Maven |
+| 05 | [selenium-java-energy](projects/05-selenium-java-energy) | UI | Selenium, Java, TestNG, Maven |
+| 06 | [api-rest-assured](projects/06-api-rest-assured) | API | REST Assured, Java |
+| 07 | [traveloka-playwright](projects/07-traveloka-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
+| 08 | [cypress-ui-automation](projects/08-cypress-ui-automation) | UI | Cypress, JavaScript |
+| 09 | [karate-api-testing](projects/09-karate-api-testing) | API | Karate, Java, Maven |
+| 10 | [k6](projects/10-k6) | Performance / load | k6, JavaScript |
+| 11 | [selenium-java-cimb-demo](projects/11-selenium-java-cimb-demo) | UI + Allure report | Selenium, Java, Maven, Allure |
+| 12 | [orangehrm-playwright](projects/12-orangehrm-playwright) | UI: login, modul PIM | Playwright, TypeScript, GitHub Actions |
+| 13 | [modena-scb-playwright](projects/13-modena-scb-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
+| 14 | [fullstack-webapp-ci-cd](projects/14-fullstack-webapp-ci-cd) | UI E2E pada web app fullstack | Playwright, GitHub Actions CI |
+
+---
+
+## 📁 Struktur Repo
 
 ```
-├── projects/                        # Playwright test suites
-│   └── 01-saucelabs-playwright/
-│       ├── tests/
-│       ├── pages/                   # Page Object Model
-│       └── playwright.config.js
-│
-├── selenium-projects/               # Selenium test suites
-│   └── 01-saucelabs-java/
-│       ├── src/test/java/
-│       └── pom.xml
-│
-├── allure-results/                  # Test report output
-└── .github/workflows/               # CI/CD pipeline
+├── projects/                   # Semua project test (01–14)
+│   ├── 01-saucelabs-playwright/
+│   ├── ...
+│   └── 14-fullstack-webapp-ci-cd/
+├── .github/workflows/          # CI/CD (GitHub Actions)
+└── allure-results/             # Output Allure (contoh)
 ```
 
 ---
 
-## 🚀 Projects
+## ⚙️ Cara Menjalankan
 
-### 1. SauceLabs Demo – Playwright (JavaScript)
-**Target:** [saucedemo.com](https://www.saucedemo.com)
+Setiap project berdiri sendiri. Masuk ke folder project, lalu ikuti README di dalamnya.
 
-End-to-end test automation untuk aplikasi e-commerce demo, mencakup:
-- ✅ Login (valid & invalid user)
-- ✅ Product sorting & filtering
-- ✅ Add to cart & checkout flow
-- ✅ Form validation (negative test cases)
-- ✅ Logout
-
-**Highlights:**
-- Implementasi **Page Object Model (POM)**
-- Multi-browser: Chromium, Firefox, WebKit
-- Allure Report integration
-
----
-
-### 2. SauceLabs Demo – Selenium + Java
-**Target:** [saucedemo.com](https://www.saucedemo.com)
-
-Test automation menggunakan Selenium WebDriver dengan Java:
-- ✅ Login flow
-- ✅ Cart management
-- ✅ Checkout end-to-end
-
-**Highlights:**
-- TestNG framework
-- Page Object Model
-- Maven dependency management
-
----
-
-## 🛠️ Tech Stack
-
-| Tool | Kegunaan |
-|---|---|
-| Playwright | UI test automation (JS) |
-| Selenium WebDriver | UI test automation (Java) |
-| Allure Report | Test reporting |
-| GitHub Actions | CI/CD pipeline |
-| TestNG | Java test runner |
-| Maven | Java build tool |
-
----
-
-## ⚙️ Cara Menjalankan Test
-
-### Playwright (JavaScript)
+**Playwright (contoh):**
 
 ```bash
-# Install dependencies
+cd projects/01-saucelabs-playwright
 npm install
-
-# Run semua test
+npx playwright install
 npx playwright test
-
-# Run test dengan UI mode
-npx playwright test --ui
-
-# Run test browser tertentu
-npx playwright test --project=chromium
-
-# Generate Allure report
-npx allure generate allure-results --clean -o allure-report
-npx allure open allure-report
 ```
 
-### Selenium – Java
+**Selenium Java (contoh):**
 
 ```bash
-# Pastikan Maven sudah terinstall
+cd projects/03-selenium-java
 mvn clean test
-
-# Generate Allure report
-mvn allure:report
 ```
 
----
+**k6 (contoh):**
 
-## 📊 Test Report
-
-Allure report tersedia setelah menjalankan test. Contoh tampilan:
-
-> *Screenshot atau GIF Allure report bisa ditambahkan di sini*
+```bash
+cd projects/10-k6
+k6 run scripts/smoke-test.js
+```
 
 ---
 
 ## 🔄 CI/CD
 
-Test berjalan otomatis via **GitHub Actions** setiap ada push atau pull request ke branch `main`.
+Saat ini pipeline GitHub Actions (`.github/workflows/playwright.yml`) berjalan untuk **project 14** saat ada push atau pull request ke `main` yang menyentuh folder project tersebut. Pipeline meliputi:
 
-Pipeline meliputi:
-1. Install dependencies
-2. Run test suite
-3. Generate & publish Allure report
+1. Install dependencies dan build frontend
+2. Jalankan frontend dan tunggu server siap
+3. Jalankan Playwright test (Chromium)
 
 ---
 
 ## 📬 Kontak
 
-**Erza** – QA Automation Engineer  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/username-kamu)
+**Erza** – QA Automation Engineer
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/erzaspecter)
