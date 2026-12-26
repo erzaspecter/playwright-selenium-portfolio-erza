@@ -60,7 +60,7 @@ describe('Energy Solutions - Homepage Tests', () => {
     //cy.get('input.name').type('Erza Akbar');
     cy.get('input[name="name_home"]').type('Erza Akbar');
     cy.get('input[name="email_home"]').type('akbarerza3@gmail.com');
-    cy.get('input[name="phone_home"]').type('081280984758');
+    cy.get('input[name="phone_home"]').type('081234567890');
     cy.get('#address-input-home').type('Jl. Merdeka No. 123, Jakarta');    
   });
 });
