@@ -34,7 +34,7 @@ export default function Home() {
 
       <div className="container mx-auto px-4 py-8">
         <h1 className="mb-6 text-3xl font-bold">
-          Welcome to Modena Store
+          Welcome to Demo Store
         </h1>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">

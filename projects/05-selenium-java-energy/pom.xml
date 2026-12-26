@@ -5,8 +5,8 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     
-    <groupId>com.modena</groupId>
-    <artifactId>selenium-modena-energy</artifactId>
+    <groupId>com.portfolio</groupId>
+    <artifactId>selenium-energy</artifactId>
     <version>1.0.0</version>
     
     <properties>
@@ -154,7 +154,7 @@
                         </property>
                         <property>
                             <name>listener</name>
-        <value>com.modena.energy.listeners.TestListener,com.modena.energy.listeners.ExtentReportListener</value>                        </property>
+        <value>com.portfolio.energy.listeners.TestListener,com.portfolio.energy.listeners.ExtentReportListener</value>                        </property>
                     </properties>
                     
                     <!-- Include/Exclude patterns -->

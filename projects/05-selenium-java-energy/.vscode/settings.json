@@ -80,7 +80,6 @@
     "xml.validation.enabled": true,
     // ==================== EXTENSIONS ====================
     "redhat.telemetry.enabled": false,
-    "vscode.edgeDevTools.defaultUrl": "https://energy.modena.com/id_en",
     // ==================== TERMINAL ====================
     "terminal.integrated.defaultProfile.windows": "PowerShell",
     "terminal.integrated.shellIntegration.enabled": true,

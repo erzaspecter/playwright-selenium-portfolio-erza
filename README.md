@@ -18,16 +18,16 @@
 | 01 | [saucelabs-playwright](projects/01-saucelabs-playwright) | UI E2E: login, cart, checkout, data-driven, load | Playwright, JavaScript, POM, Cucumber (BDD) |
 | 02 | [api-playwright](projects/02-api-playwright) | API: CRUD user & posts, validasi schema | Playwright API, JavaScript |
 | 03 | [selenium-java](projects/03-selenium-java) | UI | Selenium, Java, TestNG, Maven |
-| 04 | [selenium-java-ciao](projects/04-selenium-java-ciao) | UI | Selenium, Java, TestNG, Maven |
+| 04 | [selenium-java-service-portal](projects/04-selenium-java-service-portal) | UI | Selenium, Java, TestNG, Maven |
 | 05 | [selenium-java-energy](projects/05-selenium-java-energy) | UI | Selenium, Java, TestNG, Maven |
 | 06 | [api-rest-assured](projects/06-api-rest-assured) | API | REST Assured, Java |
-| 07 | [traveloka-playwright](projects/07-traveloka-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
+| 07 | [travel-booking-playwright](projects/07-travel-booking-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
 | 08 | [cypress-ui-automation](projects/08-cypress-ui-automation) | UI | Cypress, JavaScript |
 | 09 | [karate-api-testing](projects/09-karate-api-testing) | API | Karate, Java, Maven |
 | 10 | [k6](projects/10-k6) | Performance / load | k6, JavaScript |
-| 11 | [selenium-java-cimb-demo](projects/11-selenium-java-cimb-demo) | UI + Allure report | Selenium, Java, Maven, Allure |
+| 11 | [selenium-java-orangehrm](projects/11-selenium-java-orangehrm) | UI + Allure report | Selenium, Java, Maven, Allure |
 | 12 | [orangehrm-playwright](projects/12-orangehrm-playwright) | UI: login, modul PIM | Playwright, TypeScript, GitHub Actions |
-| 13 | [modena-scb-playwright](projects/13-modena-scb-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
+| 13 | [subscription-store-playwright](projects/13-subscription-store-playwright) | UI | Playwright, JavaScript, Cucumber (BDD) |
 | 14 | [fullstack-webapp-ci-cd](projects/14-fullstack-webapp-ci-cd) | UI E2E pada web app fullstack | Playwright, GitHub Actions CI |
 
 ---

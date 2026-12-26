@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Service Portal Test Suite">
+    
+    <listeners>
+        <listener class-name="com.portfolio.listeners.TestListener"/>
+        <listener class-name="com.portfolio.listeners.ExtentReportListener"/>
+    </listeners>
+    
+    <!-- Test dengan 1 thread saja untuk menghindari banyak browser -->
+    <test name="Tracking Tests" parallel="false">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.portfolio.tests.tracking.TrackingTests"/>
+        </classes>
+    </test>
+    
+</suite>
